@@ -1,0 +1,17 @@
+sortLeaderBoard/
+│
+├── input/
+│   └── leaderboard.xlsx       # The provided input file
+│
+├── output/
+│   └── sorted_leaderboard.xlsx # The generated result
+│
+├── src/
+│   ├── index.js               # Entry point
+│   ├── parser.js              # Reads Excel, cleans data, merges tables
+│   ├── sorter.js              # Core Logic: The main sorting algorithm
+│   ├── countback.js           # Helper: Specific logic for the complex "Countback" tiebreaker
+│   └── writer.js              # Output: Generates the final Excel file with formatting
+│
+├── package.json               
+└── README.md
